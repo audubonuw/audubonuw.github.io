@@ -131,3 +131,29 @@ footer {
   border: 2px solid white;
   cursor: pointer;
 }
+.carousel {
+  position: relative;
+  max-width: 600px;
+  overflow: hidden;
+  margin: auto;
+}
+.slides {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+.slides img {
+  width: 100%;
+  flex-shrink: 0;
+}
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+.carousel button:first-of-type { left: 10px; }
+.carousel button:last-of-type { right: 10px; }
