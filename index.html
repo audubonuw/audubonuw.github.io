@@ -49,18 +49,24 @@
             </p>
         </div>
 /carousel/
-		<div class="carousel">
-	  <div class="slides" id="slides">
- 	   <img src="Sipping_Bird.jpg" alt="First image">
- 	   <img src="Sipping_Bird.jpg" alt="Second image">
-  	</div>
- 	 <button onclick="moveSlide(-1)">&#10094;</button>
- 	 <button onclick="moveSlide(1)">&#10095;</button>
-		</div>
-        <div class="footerImageContainer">
-            <img src="images/IMG_5669-Enhanced-NR - Will RANGER.jpg" alt="Goldfinch perching on a stalk" class="footerImage">
-        </div>
-        <div class="imageCredit">Image Credit: Will Ranger, 2025</div>
+		 <section aria-label="Newest Photos">
+    <div class="carousel" data-carousel>
+      <button class="carousel-button prev" data-carousel-button="prev">&#8656;</button>
+      <button class="carousel-button next" data-carousel-button="next">&#8658;</button>
+      <ul data-slides>
+        <li class="slide" data-active>
+          <img src="Sipping_Bird.jpg" alt="Nature Image #1">
+        </li>
+        <li class="slide">
+          <img src="Orange_Thrush.png" alt="Nature Image #2">
+        </li>
+        <li class="slide">
+          <img src="hummingbird_in_the_rain.jpeg" alt="Nature Image #3">
+        </li>
+      </ul>
+    </div>
+					
+    	<div class="imageCredit">Image Credit: Will Ranger, 2025</div>
         <footer>
             <p>Copyright ©2025 Audubon Society at UW-Madison.</p>
         </footer>
